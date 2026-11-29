@@ -1,5 +1,11 @@
 <h1 align="center">Hi 👋, I'm Aravind Sridhar</h1>
-<h3 align="center">AI Engineer with a Master's degree from IIT Kharagpur, specializing in computer vision, LLMs, and cloud deployment. Built patent-pending AI solutions with measurable performance improvements. 2+ years of experience delivering production-grade AI systems.</h3>
+<h3 align="center">AI/ML Engineer and IIT Kharagpur alumnus specializing in Generative AI and production machine learning, with over three years of experience building AI systems for healthcare.
+
+My expertise spans the full AI lifecycle: designing retrieval-augmented generation (RAG) systems, fine-tuning and optimizing large language models, developing deep learning and computer vision models, and deploying them at scale through robust MLOps pipelines on AWS and GCP.
+
+I have delivered AI solutions in a domain where accuracy, reliability and regulatory standards are critical. My work has contributed to an FDA 510(k)-cleared clinical AI product, large-scale automation of healthcare operations, and $1.5M in annual cost savings.
+
+My academic training in Medical Imaging and Informatics and in Biomedical Engineering gives me the domain depth to translate complex healthcare problems into reliable, high-impact AI systems.</h3>
 
 ![Profile views](https://counter.kuber.studio/Aravind-Sridhar/hacker/count.svg)
 
