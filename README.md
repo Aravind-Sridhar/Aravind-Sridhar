@@ -5,6 +5,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/aravindsridhar30"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge"></a>
+  <a href="https://aravind-sridhar.github.io/"><img alt="Portfolio website" src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge"></a>
   <a href="https://aravind-sridhar.github.io/dsa-visual/"><img alt="dsa-visual live site" src="https://img.shields.io/badge/dsa--visual-Live_site-0D9488?style=for-the-badge"></a>
 </p>
 
